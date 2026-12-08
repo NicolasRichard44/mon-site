@@ -15,11 +15,11 @@
    ```
 2. Installer les dépendances :
    ```bash
-   npm install
+   pnpm install
    ```
 3. Lancer le serveur de développement :
    ```bash
-   npm start
+   pnpm start
    ```
 4. Accéder à l'application : [http://localhost:4200](http://localhost:4200)
 

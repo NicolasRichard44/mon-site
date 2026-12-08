@@ -1,0 +1,12 @@
+# Refuse les versions publiées il y a moins de 24 h (protection contre les paquets compromis)
+minimumReleaseAge: 1440
+
+# Seuls ces paquets peuvent exécuter leurs scripts d'installation
+onlyBuiltDependencies:
+  - esbuild
+
+# Ces paquets ont des binaires précompilés : leurs scripts (recompilation de secours) restent bloqués
+ignoredBuiltDependencies:
+  - '@parcel/watcher'
+  - lmdb
+  - msgpackr-extract

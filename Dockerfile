@@ -1,10 +1,11 @@
 # Étape de build
 FROM node:26 AS build
 WORKDIR /app
-COPY package.json package-lock.json ./
-RUN npm ci
+RUN npm install -g pnpm@10.34.9
+COPY package.json pnpm-lock.yaml pnpm-workspace.yaml ./
+RUN pnpm install --frozen-lockfile
 COPY . .
-RUN npm run build --prod --build-optimizer
+RUN pnpm run build
 
 # Étape de déploiement (NGINX)
 FROM nginx:alpine
