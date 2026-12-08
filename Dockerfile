@@ -1,8 +1,9 @@
 # Étape de build
 FROM node:26 AS build
 WORKDIR /app
-RUN npm install -g pnpm@10.34.9
 COPY package.json pnpm-lock.yaml pnpm-workspace.yaml ./
+# Installe la version de pnpm déclarée dans package.json (champ packageManager)
+RUN npm install -g "$(node -p "require('./package.json').packageManager")"
 RUN pnpm install --frozen-lockfile
 COPY . .
 RUN pnpm run build
