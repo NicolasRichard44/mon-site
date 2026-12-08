@@ -12,26 +12,27 @@
   },
   "private": true,
   "dependencies": {
-    "@angular/common": "^21.2.6",
-    "@angular/compiler": "^21.2.6",
-    "@angular/core": "^21.2.6",
-    "@angular/platform-browser": "^21.2.6",
-    "@angular/router": "^21.2.6",
+    "@angular/common": "^22.3.2",
+    "@angular/compiler": "^22.3.2",
+    "@angular/core": "^22.3.2",
+    "@angular/platform-browser": "^22.3.2",
+    "@angular/router": "^22.3.2",
     "rxjs": "~7.8.0",
     "tslib": "^2.3.0",
     "zone.js": "~0.16.0"
   },
   "devDependencies": {
-    "@angular/build": "^21.2.5",
-    "@angular/cli": "~21.2.5",
-    "@angular/compiler-cli": "^21.2.6",
+    "@angular/build": "^22.3.0",
+    "@angular/cli": "~22.3.0",
+    "@angular/compiler-cli": "^22.3.2",
     "@eslint/js": "^10.0.1",
     "@tailwindcss/postcss": "^4.2.1",
-    "angular-eslint": "21.4.0",
+    "angular-eslint": "22.8.0",
     "autoprefixer": "^10.4.21",
     "eslint": "^10.0.3",
+    "istanbul-lib-instrument": "^6.0.3",
     "tailwindcss": "^4.0.0",
-    "typescript": "~5.9.0",
+    "typescript": "~6.0.3",
     "typescript-eslint": "8.75.0"
   }
 }

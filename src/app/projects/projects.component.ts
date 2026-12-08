@@ -12,7 +12,7 @@ export class ProjectsComponent {
   projects = [
     {
       title: 'Site Web Angular',
-      description: 'Portfolio personnel développé avec Angular 21, TailwindCSS et TypeScript. Architecture moderne avec composants standalone.',
+      description: 'Portfolio personnel développé avec Angular 22, TailwindCSS et TypeScript. Architecture moderne avec composants standalone.',
       technologies: ['Angular', 'TypeScript', 'TailwindCSS'],
       status: 'completed',
       link: '#',
